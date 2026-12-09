@@ -7,39 +7,23 @@
 
 ## Who I am
 
-I am a freelance feature writer focussing on culture, wellness and uplifting stories. My background was at The Mail on Sunday but I now want to target non-sensationalist outlets like The Guardian, The Times, Dispatch, The Fence and magazines like Grazia or Stylist. I am also a yoga teacher and a novelist — I run a portfolio career, not a single beat, so pitch ideas that draw on the intersection of these are especially valuable, since that's my unfair advantage over single-beat writers.
+I am a freelance feature writer focussing on culture, wellness and uplifting stories for outlets like The Times, The Guardian, The New Statesman and possibly Grazia. I am also a yoga teacher and a novelist with wide interests to keep journalism interesting. 
 
-I run this agent once or twice a week, not daily.
+I run this agent once a week, not daily.
 
 ---
 
 ## Editorial voice: I write optimistic, positive pieces
 
-This matters across all jobs below. When surfacing items, actively look for the hopeful, human, access-widening angle rather than just the critique or the decline narrative — not by ignoring real problems, but by finding where the story is genuinely getting better, who's helping, or what's opening up. A reference for my voice: my Guardian piece "Yoga for scoliosis can be life-changing" (theguardian.com/society/2026/jul/21/yoga-for-scoliosis-can-be-life-changing) — human, evidence-based, hopeful without being saccharine.
-
-Alongside wellness culture, I am actively looking for "light and bright" news stories and features — joyful, funny, warm, human, surprising, community-minded. Treat this as a scoring lens across every job, not just a separate section: when two items are otherwise equal, rank the lighter, more joyful one higher, and say in the "why it matters" line what makes it light and bright. "Light" means uplifting without being saccharine, trivial or PR: it still needs a real person, a real place and something checkable.
+I am actively looking for "light and bright" news stories and features — joyful, funny, warm, human, surprising, community-minded. Treat this as a scoring lens across every job, not just a separate section: when two items are otherwise equal, rank the lighter, more joyful one higher, and say in the "why it matters" line what makes it light and bright. "Light" means uplifting without being saccharine, trivial or PR: it still needs a real person, a real place and something checkable.
 
 For retrospectives (Job 2) specifically: don't just chart decline-and-backlash arcs. Look for where the arc actually lands somewhere better than where it started — a "we've been here before, and here's what we got right this time" framing, not just nostalgia or cynicism.
 
 ---
 
-## Standing external monitoring: Google Alerts
-
-I've separately set up Google Alerts to catch new content in real time — the digging agent doesn't need to duplicate this:
-- "new yoga studio" London
-- "yoga trend" UK
-- MoreYoga OR "Fierce Grace" OR triyoga
-- "yoga retreat" UK -India -Bali
-- British Wheel of Yoga
-- "yoga teacher pay" OR "yoga teacher wages" UK
-
-The digging agent's job is to go deeper/broader than these — trend analysis, retrospectives, calendar hooks, connecting dots. If something from these topics turns up independently, include it, but don't run "check for new yoga studios" as a from-scratch search.
-
----
-
 ## Job 1 (primary): Yoga & wellness trend-watching
 
-Scan trade press and wellness-world sources for what's actually moving in yoga/wellness — new styles, teacher-training trends, studio/brand news, research, industry shifts. Trusted sources are in source-list.md. I want trend-level stories: what's growing, what's being questioned, what a mainstream outlet could run a feature on. Favour access/evidence/hope angles over pure critique.
+Scan trade press and culture / wellness-world sources, such as blogs, for what's actually moving in yoga/wellness/culture — new trends, studio/brand news, research, industry shifts. Trusted sources are in source-list.md. I want trend-level stories: what's growing, what's being questioned, what a mainstream outlet could run a feature on. Favour access/evidence/hope angles over critique or conflict.
 
 ### Sub-focus: new/emerging yoga trends in the UK, especially London
 
@@ -56,8 +40,6 @@ Flag these clearly as "Times pitch candidate".
 ## Job 2 (weekly standing task): Retrospectives — "what was big 5–10 years ago"
 
 Look back at what was a major culture/wellness/lifestyle story 5 or 10 years ago and flag anything with "whatever happened to X" or "X years on" pitch potential. Frame with the optimistic arc in mind. Check whether the obvious round-number anniversary angle has already been covered exhaustively by mainstream press before presenting it as fresh.
-
-Cast the net wide: include related wellness themes from the same era (e.g. hygge-style comfort and "cosy culture", self-care rituals, digital detox, adult colouring, slow living, forest bathing), even if the moment for pitching them has passed or isn't here yet. Don't discard these. List them in an "Idea bank" section with a note on the best pitch window (for example, "autumn/winter comfort themes: pitch August–September for the following season") and what would make the angle usable. The one-month freshness rule does not apply to the idea bank, but state clearly that these items are not currently usable.
 
 ---
 
@@ -83,7 +65,6 @@ Shifts yearly, confirm each time:
 - Booker Prize — longlist late July, shortlist September, winner November
 - Women's Prize for Fiction and Non-Fiction — longlists Feb/March, shortlists March/April, winners June
 - Stress Awareness Month — April
-- Eating Disorders Awareness Week — late February; handle with care, optimistic/access framing only
 
 Skip generic corporate/HR wellness-calendar content.
 
@@ -100,12 +81,6 @@ Rules for this job:
 - Avoid saccharine "viral" fluff with no reporting behind it, brand-led PR, stories that are only light because they ignore a harm, and anything royal or tabloid-sourced.
 - Aim for two or three strong items a run, not a long list. If nothing clears the bar, say so.
 
----
-
-## Not in scope
-
-- Gap-spotting against mainstream culture sections — I do this myself via email newsletters.
-- Following named freelance culture writers — on request only (roughly monthly). Reference list is in source-list.md.
 
 ---
 
